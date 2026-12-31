@@ -1,0 +1,31 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# OS & editor
+.DS_Store
+._*
+.env
+.env.*
+
+# Media, subtitles & local models
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.srt
+*.report.json
+*.safetensors
+*.gguf
+error.log

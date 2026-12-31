@@ -1,0 +1,31 @@
+[project]
+name = "video2text"
+version = "0.1.0"
+description = "Extract speech from a video, caption it (English, Japanese or Chinese) and translate English or Japanese to Chinese, all locally on Apple Silicon"
+authors = [
+    { name = "enjoytimes" }
+]
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "jieba>=0.42.1",
+    "mlx-lm>=0.32.0",
+    "mlx-qwen3-asr>=0.4.4,<0.5",  # asr.py patches its repetition detector; re-check before upgrading
+    "nagisa>=0.3.0",
+    "opencc-python-reimplemented>=0.1.7",
+    "rapidfuzz>=3.14.6",
+    "silero-vad>=6.2.3",
+]
+
+[project.scripts]
+video2text = "video2text.cli:main"
+video2text-score = "video2text.score:main"
+
+[build-system]
+requires = ["uv_build>=0.11.28,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
